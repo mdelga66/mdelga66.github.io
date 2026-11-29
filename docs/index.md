@@ -11,7 +11,7 @@ as part of<br>
 for<br>
 <font size= "5"> Team 105 </font><br>
 
-**Submission: 10/29/2026** <br>
+**Submission: 11/29/2026** <br>
 [RadioLink Team Website](https://asu-egr304-2026-f-105.github.io/EGR304-2026-F-105.github.io/)<br>
 </center>
 
@@ -22,7 +22,7 @@ for<br>
 ### Project Summary
 
 * Team 105 is developing RadioLink, a portable, off-grid communication device for when cellular or internet service is unavailable. Each team member builds one subsystem around a PIC18F57Q43 Curiosity Nano, and the boards connect through standardized connectors with a shared ground.
-* My subsystem is audio input. A CMC-6027-24T electret microphone captures the user’s voice, and an MCP6004 amplifier stage boosts the signal for the PIC’s analog-to-digital converter. The board runs from a single 3.3 V supply.
+* My subsystem is audio input. A CMC-6027-24T electret microphone captures the user’s voice, and an MCP6004 amplifier stage boosts the signal for the PIC’s analog-to-digital converter. The board runs from a single 5V supply.
 
 ### My Contribution
 
