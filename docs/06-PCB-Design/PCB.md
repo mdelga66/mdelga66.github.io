@@ -18,14 +18,24 @@ Components are arranged logically to separate noisy digital switching circuits f
 * **Digital Section:** The PIC18F57Q43 Curiosity Nano module sits centralized to streamline routing to the off-board system headers. Unused op-amp pins are cleanly tied to buffers to prevent floating oscillations.
 * **Manufacturing Details:** To meet submission criteria, custom footprint pad mappings were fully matched with their schematic pin configurations. Large, bold initials (**MD**) are permanently etched directly into the copper on the top layer (`F.Cu`) for unmistakable board identification. Test points are left fully accessible to facilitate rapid probing of the 5V, GND, VB, MIC_OUT, and ADC_IN nodes.
 
-**PCB Layout Top and Bottom**
+## Final PCB Design (from KiCad)
 
-![PCB Layout Top and Bottom](PCBfcu.png){style="width: 350px; height: 300px;"}
-![PCBbcu.png](PCBbcu.png){style="width: 350px; height: 300px;"}
-![PCBbcu.png](pcb1.png){style="width: 350px; height: 300px;"}
+**Top layer (F.Cu)**
+
+![PCB layout, top layer (F.Cu)](PCBfcu.png){ width="400" }
+
+**Bottom layer (B.Cu)**
+
+![PCB layout, bottom layer (B.Cu)](PCBbcu.png){ width="400" }
+
+**3D view**
+
+![PCB 3D view](pcb1.png){ width="400" }
+
 ## Resources
 
 The manufacturing files and layout plots are available for download below:
-* *fcu and bcu PDFs:* [*F.cu*](pcbfcu2.pdf) [*B.cu*](pcbbcu1.pdf)
-* *Gerbers and the drill* [*here*](GERBERS.zip)
 
+* *F.Cu and B.Cu PDFs:* [*F.Cu*](pcbfcu2.pdf), [*B.Cu*](pcbbcu1.pdf)
+* *Gerbers and the drill files:* [*here*](GERBERS.zip)
+* *KiCad project (zip):*

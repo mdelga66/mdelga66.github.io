@@ -42,11 +42,11 @@ The Bill of Materials below lists the components required for my subsystem. Comp
 | 12 x 12 mm tactile pushbutton, SPST-NO, through-hole, 12 mm actuator height | 1 | $0.30 | $0.30 | Same Sky (formerly CUI Devices) | TS14-1212-120-BK-260-SCR-D | [DigiKey](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/TS14-1212-120-BK-260-SCR-D/16562671) | n/a | SW1 |
 | PCB test point, through-hole, red | 6 | $0.30 | $1.80 | Keystone Electronics | 5010 | [DigiKey](https://www.digikey.com/en/products/detail/keystone-electronics/5010/255332) | n/a | TP1, TP2, TP3, TP4, TP5, TP6 |
 | PIC18F57Q43 Curiosity Nano development board | 1 | $0.00 | $0.00 | Microchip Technology | Generic / class stock | PRLTA 109 | [Datasheet / Product Page](https://www.microchip.com/en-us/development-tool/dm164150) | U1 |
-| 5 V linear voltage regulator, 1.5 A, TO-220 | 1 | $1.86 | $1.86 | Texas Instruments | LM7805CT/NOPB | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/LM7805CT-NOPB/3901929) | n/a | U2 |
+| 5 V linear voltage regulator, 1 A, TO-220 | 1 | $1.00 | $1.00 | onsemi | MC7805CTG | [Arrow](https://www.arrow.com/en/products/mc7805ctg/on-semiconductor) | n/a | U2 |
 | Quad rail-to-rail operational amplifier, MCP6004, 14-PDIP | 1 | $0.00 | $0.00 | Microchip Technology | Generic / class stock | PRLTA 109 | [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf) | U3 |
 
-
 ## Bill of Materials (as Image)
-![](Mateo_Delgado_BOM.png){style width: "2000"}
-**Figure 2:** Bill of Materials as a screenshot.
 
+![Bill of Materials as a screenshot](Mateo_Delgado_BOM.png){ width="900" }
+
+**Figure 1:** Bill of Materials as a screenshot.
