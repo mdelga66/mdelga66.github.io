@@ -15,7 +15,7 @@
         <link rel="prev" href="../../06-PCB-Design/PCB/">
       
       
-        <link rel="next" href="../../Appendix/">
+        <link rel="next" href="../../08-Hardward-V2/Hardware-V2/">
       
       
       <link rel="icon" href="../../static/logo304.png">
@@ -26,7 +26,7 @@
 
     
       
-        <title>07 PCB Final - EGR 304 Mateo Delgado Data Sheet</title>
+        <title>Final PCB - EGR 304 Mateo Delgado Data Sheet</title>
       
     
     
@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#finished-pcb" class="md-skip">
+        <a href="#raw-pcb-before-population" class="md-skip">
           Skip to content
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              07 PCB Final
+              Final PCB
             
           </span>
         </div>
@@ -361,12 +361,32 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../Appendix/" class="md-tabs__link">
+        <a href="../../08-Hardward-V2/Hardware-V2/" class="md-tabs__link">
           
   
     
   
-  Appendix
+  08 Hardward V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../09-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  09 Resources
 
         </a>
       </li>
@@ -787,7 +807,7 @@
           
   
   <span class="md-ellipsis">
-    07 PCB Final
+    Final PCB
   </span>
   
 
@@ -798,7 +818,7 @@
         
   
   <span class="md-ellipsis">
-    07 PCB Final
+    Final PCB
   </span>
   
 
@@ -816,6 +836,15 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#raw-pcb-before-population" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB (Before Population)
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#finished-pcb" class="md-nav__link">
@@ -840,6 +869,15 @@
   <a href="#microphone-on" class="md-nav__link">
     <span class="md-ellipsis">
       Microphone On
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      Behavior
     </span>
   </a>
   
@@ -876,14 +914,50 @@
     
       
         
-          
-        
+      
+    
+    
+      
+      
+    
+    
       
         
-      
         
       
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
         
+  
+  
+    <a href="../../08-Hardward-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Hardward V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
       
         
       
@@ -903,11 +977,11 @@
         
   
   
-    <a href="../../Appendix/" class="md-nav__link">
+    <a href="../../09-Resources/Resources/" class="md-nav__link">
       
   
   <span class="md-ellipsis">
-    Appendix
+    09 Resources
   </span>
   
 
@@ -947,6 +1021,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#raw-pcb-before-population" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB (Before Population)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#finished-pcb" class="md-nav__link">
     <span class="md-ellipsis">
       Finished PCB
@@ -969,6 +1052,15 @@
   <a href="#microphone-on" class="md-nav__link">
     <span class="md-ellipsis">
       Microphone On
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      Behavior
     </span>
   </a>
   
@@ -1002,22 +1094,30 @@
   
 
 
-  <h1>07 PCB Final</h1>
+  <h1>Final PCB</h1>
 
+<h2 id="raw-pcb-before-population">Raw PCB (Before Population)</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../rawpcb.jpeg" data-desc-position="bottom"><img alt="Raw microphone subsystem PCB before soldering" src="../rawpcb.jpeg" width="400"></a></p>
+<p><em>Figure 1: The bare manufactured PCB before any components were soldered.</em></p>
 <h2 id="finished-pcb">Finished PCB</h2>
+<p>The finished board was assembled with through-hole parts, including the onsemi MC7805CTG regulator and fuse F1 (Littelfuse 0251.500MXL), and was tested with the PIC18F57Q43 Curiosity Nano plugged in.</p>
 <h3 id="microphone-off">Microphone Off</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../IMG_2548.jpeg" data-desc-position="bottom"><img alt="Microphone off: test LED indicates the mic is not active" src="../IMG_2548.jpeg"></a></p>
-<p><em>Figure 1: Finished microphone subsystem PCB with the mic button not pressed. The test LED is in its off state and the RF3 LED on the pico is on, indicating the microphone is not active.</em></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../A6702260.JPG" data-desc-position="bottom"><img alt="Microphone off: test LED indicates the mic is not active" src="../A6702260.JPG" width="400"></a></p>
+<p><em>Figure 2: Finished microphone subsystem PCB with the mic button not pressed. The test LED is off indicating the microphone is not active.</em></p>
 <h3 id="microphone-on">Microphone On</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../IMG_2549.jpeg" data-desc-position="bottom"><img alt="Microphone on: button pressed, test LED indicates the mic is active" src="../IMG_2549.jpeg"></a></p>
-<p><em>Figure 2: Finished microphone subsystem PCB with the mic button pressed. The test LED state changes and the RF3 LED is now off, indicating the microphone is active and the button press is registered by the PIC.</em></p>
-<p><em>When the microphone detect noise at a certain threshold, the test LED blinks until noise threshold is below the required state.</em> </p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../IMG_2549.jpeg" data-desc-position="bottom"><img alt="Microphone on: button pressed, test LED indicates the mic is active" src="../IMG_2549.jpeg" width="400"></a></p>
+<p><em>Figure 3: Finished microphone subsystem PCB with the mic button pressed. The test LED state changes, indicating the microphone is active and the PIC registered the button press.</em></p>
+<h3 id="behavior">Behavior</h3>
+<p>When the microphone detects noise above a set threshold, the test LED stays on until the noise level drops back below the threshold.</p>
 
 
 
 
 
 
+
+  
+  
 
 
 
@@ -1064,13 +1164,13 @@
         
         
           
-          <a href="../../Appendix/" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix - Main Page">
+          <a href="../../08-Hardward-V2/Hardware-V2/" class="md-footer__link md-footer__link--next" aria-label="Next: Hardware V2.0">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Appendix - Main Page
+                Hardware V2.0
               </div>
             </div>
             <div class="md-footer__button md-icon">

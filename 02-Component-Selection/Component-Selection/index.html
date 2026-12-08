@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#summary-of-final-major-components" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -356,12 +361,32 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../Appendix/" class="md-tabs__link">
+        <a href="../../08-Hardward-V2/Hardware-V2/" class="md-tabs__link">
           
   
     
   
-  Appendix
+  08 Hardward V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../09-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  09 Resources
 
         </a>
       </li>
@@ -548,6 +573,17 @@
       
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Component Selection
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -557,6 +593,41 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-configuration-mcc-and-pin-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Configuration (MCC) and Pin Usage
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -810,14 +881,50 @@
     
       
         
-          
-        
+      
+    
+    
+      
+      
+    
+    
       
         
-      
         
       
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
         
+  
+  
+    <a href="../../08-Hardward-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Hardward V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
       
         
       
@@ -837,11 +944,11 @@
         
   
   
-    <a href="../../Appendix/" class="md-nav__link">
+    <a href="../../09-Resources/Resources/" class="md-nav__link">
       
   
   <span class="md-ellipsis">
-    Appendix
+    09 Resources
   </span>
   
 
@@ -874,6 +981,32 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-configuration-mcc-and-pin-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Configuration (MCC) and Pin Usage
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -897,6 +1030,104 @@
 
   <h1>Component Selection</h1>
 
+<h2 id="summary-of-final-major-components">Summary of Final Major Components</h2>
+<table>
+<thead>
+<tr>
+<th>Subsystem</th>
+<th>Part</th>
+<th>Why it was chosen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>Microchip PIC18F57Q43 Curiosity Nano</td>
+<td>Built-in ADC, DAC and UART, and I already owned the board</td>
+</tr>
+<tr>
+<td>Microphone</td>
+<td>CUI Devices CMC-6027-24T electret microphone</td>
+<td>Cheap, small, through-hole, and gives an analog signal for the ADC</td>
+</tr>
+<tr>
+<td>Amplifier</td>
+<td>Microchip MCP6004 quad op amp</td>
+<td>Rail-to-rail, runs from 5 V, and has spare amplifiers for the reference</td>
+</tr>
+<tr>
+<td>Voltage regulator</td>
+<td>onsemi MC7805CTG 5 V linear regulator</td>
+<td>Turns the 9 V wall adapter into a steady 5 V rail, through-hole TO-220</td>
+</tr>
+<tr>
+<td>Fuse</td>
+<td>Littelfuse 0251.500MXL (F1)</td>
+<td>Protects the board and the supply from an overcurrent fault</td>
+</tr>
+</tbody>
+</table>
+<h2 id="microcontroller-configuration-mcc-and-pin-usage">Microcontroller Configuration (MCC) and Pin Usage</h2>
+<table>
+<thead>
+<tr>
+<th>Pin</th>
+<th>Subsystem / Function</th>
+<th>Direction</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RA0</td>
+<td>ADC1 (analog input)</td>
+<td>Input</td>
+<td>Amplified microphone signal from the MCP6004 (0 to 5 V)</td>
+</tr>
+<tr>
+<td>RA1</td>
+<td>UART RX</td>
+<td>Input</td>
+<td>Receives data on connector 1, pin 1</td>
+</tr>
+<tr>
+<td>RB2</td>
+<td>UART TX</td>
+<td>Output</td>
+<td>Sends the digitized audio on connector 1, pin 2 to Sultan's board</td>
+</tr>
+<tr>
+<td>RC4</td>
+<td>Digital I/O</td>
+<td>Input</td>
+<td>Push button (Button 1)</td>
+</tr>
+<tr>
+<td>RC5</td>
+<td>Digital I/O</td>
+<td>Output</td>
+<td>Test LED on the PCB</td>
+</tr>
+<tr>
+<td>RF3</td>
+<td>Digital I/O</td>
+<td>Output</td>
+<td>Onboard Curiosity Nano LED, used for debugging</td>
+</tr>
+<tr>
+<td>VTG</td>
+<td>Power</td>
+<td>Input</td>
+<td>Powers the Curiosity Nano from the 5 V rail</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>Power</td>
+<td>--</td>
+<td>Common ground with connector 1</td>
+</tr>
+</tbody>
+</table>
 <p><em>Table 1: DAC Component Selection</em></p>
 <p><strong>Digital-to-Analog Converter (DAC) — Individual Subsystem</strong></p>
 <table>
@@ -919,7 +1150,7 @@
 <td>* More expensive<br>* No breadboard-friendly DIP package<br>* Requires a completely custom software driver</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../dacoption3.png" data-desc-position="bottom"><img alt="" src="../dacoption3.png"></a><br>* Option 3. <br>* Microchip MCP4725 12-bit I2C DAC<br>* Low cost (verify price)<br>* <a href="https://www.microchip.com/en-us/product/mcp4725">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../dacoption3.png" data-desc-position="bottom"><img alt="" src="../dacoption3.png"></a><br>* Option 3. <br>* Microchip MCP4725 12-bit I2C DAC<br>* Low cost ($0.93)<br>* <a href="https://www.microchip.com/en-us/product/mcp4725">Link to product</a></td>
 <td>* 12-bit resolution<br>* Runs from 2.7 V to 5.5 V, compatible with the 5 V supply<br>* Simple two-wire I2C interface<br>* Built-in EEPROM remembers its last output setting</td>
 <td>* Costs more than the internal DAC<br>* Needs an I2C driver and extra wiring<br>* I2C speed limits how fast samples can be updated</td>
 </tr>
@@ -939,17 +1170,17 @@
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic1.jpg" data-desc-position="bottom"><img alt="" src="../mic1.jpg"></a><br>* Option 1. <br>* CUI Devices CMC-6027-24T Electret Microphone<br>* Low cost (verify price)<br>* <a href="https://www.cuidevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6027-24t">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic1.jpg" data-desc-position="bottom"><img alt="" src="../mic1.jpg"></a><br>* Option 1. <br>* CUI Devices CMC-6027-24T Electret Microphone<br>* Low cost ($3.08)<br>* <a href="https://www.cuidevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6027-24t">Link to product</a></td>
 <td>* Low cost<br>* Small 6 mm through-hole form factor<br>* Analog output works directly with the PIC's ADC<br>* Simple to prototype and solder<br>* Can be biased from the 5 V supply</td>
 <td>* Output signal is very small and needs amplification<br>* Needs a bias resistor and DC-blocking capacitor<br>* Analog signal is susceptible to noise</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic2.jpg" data-desc-position="bottom"><img alt="" src="../mic2.jpg"></a><br>* Option 2. <br>* Adafruit MAX9814 Microphone Amplifier Breakout<br>* About $8/each (verify price)<br>* <a href="https://www.adafruit.com/product/1713">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic2.jpg" data-desc-position="bottom"><img alt="" src="../mic2.jpg"></a><br>* Option 2. <br>* Adafruit MAX9814 Microphone Amplifier Breakout<br>* About $7.95/each<br>* <a href="https://www.adafruit.com/product/1713">Link to product</a></td>
 <td>* Built-in amplifier with automatic gain control<br>* Higher output level, so less external circuitry<br>* Ready to use on a breadboard</td>
 <td>* More expensive<br>* Automatic gain control can distort or pump the audio<br>* Hides the amplifier stage we are supposed to design</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic3.png" data-desc-position="bottom"><img alt="" src="../mic3.png"></a><br>* Option 3. <br>* Knowles SPU0410LR5H-QB Analog MEMS Microphone<br>* Moderate cost (verify price)<br>* <a href="https://www.digikey.co.uk/en/products/detail/syntiant/SPU0410LR5H-QB/2420983">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../mic3.png" data-desc-position="bottom"><img alt="" src="../mic3.png"></a><br>* Option 3. <br>* Knowles SPU0410LR5H-QB Analog MEMS Microphone<br>* $1.18<br>* <a href="https://www.digikey.com/en/products/detail/syntiant/SPU0410LR5H-QB/2420983">Link to product</a></td>
 <td>* Very small and consistent from part to part<br>* Built-in preamplifier, so a larger output signal<br>* Low noise and flat frequency response</td>
 <td>* Surface-mount only, which does not fit our through-hole PCB<br>* Supply voltage is limited to about 3.6 V, below our 5 V rail<br>* More expensive than an electret capsule</td>
 </tr>
@@ -969,17 +1200,17 @@
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp1.jpg" data-desc-position="bottom"><img alt="" src="../amp1.jpg"></a><br>* Option 1. <br>* Microchip MCP6004 Quad Op Amp<br>* Low cost (verify price)<br>* <a href="https://www.microchip.com/en-us/product/mcp6004">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp1.jpg" data-desc-position="bottom"><img alt="" src="../amp1.jpg"></a><br>* Option 1. <br>* Microchip MCP6004 Quad Op Amp<br>* Low cost ($0.39)<br>* <a href="https://www.microchip.com/en-us/product/mcp6004">Link to product</a></td>
 <td>* Rail-to-rail input and output<br>* Runs from 1.8 V to 6 V, compatible with the 5 V supply<br>* Low power consumption<br>* Spare op amps available for buffering the half-supply reference</td>
 <td>* Gain-bandwidth of about 1 MHz limits very high gain<br>* Four amplifiers in one package, so most go unused<br>* Higher input noise than precision audio op amps</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp2.jpg" data-desc-position="bottom"><img alt="" src="../amp2.jpg"></a><br>* Option 2. <br>* Texas Instruments LM358 Dual Op Amp<br>* Low cost (verify price)<br>* <a href="https://www.ti.com/product/LM358">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp2.jpg" data-desc-position="bottom"><img alt="" src="../amp2.jpg"></a><br>* Option 2. <br>* Texas Instruments LM358 Dual Op Amp<br>* Low cost ($0.16)<br>* <a href="https://www.ti.com/product/LM358">Link to product</a></td>
 <td>* Very common and easy to find<br>* Through-hole DIP package is breadboard-friendly<br>* Wide supply range</td>
 <td>* Output cannot swing to the positive rail, wasting part of the ADC range on a 5 V supply<br>* Not rail-to-rail, so it handles a single-supply audio signal poorly<br>* Higher power consumption</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp3.png" data-desc-position="bottom"><img alt="" src="../amp3.png"></a><br>* Option 3. <br>* Texas Instruments TLV9001 Single Op Amp<br>* Low cost (verify price)<br>* <a href="https://www.ti.com/product/TLV9001">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amp3.png" data-desc-position="bottom"><img alt="" src="../amp3.png"></a><br>* Option 3. <br>* Texas Instruments TLV9001 Single Op Amp<br>* Low cost ($0.202)<br>* <a href="https://www.ti.com/product/TLV9001">Link to product</a></td>
 <td>* Rail-to-rail input and output<br>* Runs from 1.8 V to 5.5 V, compatible with the 5 V supply<br>* Low power consumption</td>
 <td>* Single amplifier, so there are no spares to buffer the half-supply reference<br>* Only available in surface-mount packages, which does not fit our through-hole PCB<br>* Gain-bandwidth of about 1 MHz limits very high gain</td>
 </tr>
@@ -999,17 +1230,17 @@
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg1.png" data-desc-position="bottom"><img alt="" src="../reg1.png"></a><br>* Option 1. <br>* onsemi MC7805CTG 5 V Linear Regulator (TO-220)<br>* Low cost (verify price)<br>* <a href="https://www.arrow.com/en/products/mc7805ctg/on-semiconductor">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg1.png" data-desc-position="bottom"><img alt="" src="../reg1.png"></a><br>* Option 1. <br>* onsemi MC7805CTG 5 V Linear Regulator (TO-220)<br>* Low cost ($0.44)<br>* <a href="https://www.arrow.com/en/products/mc7805ctg/on-semiconductor">Link to product</a></td>
 <td>* Fixed 5 V output with no adjustment needed<br>* Accepts a 9 V wall adapter (input up to 35 V)<br>* Delivers up to 1 A<br>* Through-hole package fits our PCB<br>* Built-in thermal overload and current limiting</td>
 <td>* Dropout of about 2 V, so it needs at least 7 V in<br>* Wastes the voltage difference as heat<br>* Bulkier than newer low-dropout parts</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg2.png" data-desc-position="bottom"><img alt="" src="../reg2.png"></a><br>* Option 2. <br>* Texas Instruments TLV761 (5.0 V fixed-output version)<br>* Low cost (verify price)<br>* <a href="https://www.ti.com/product/TLV761">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg2.png" data-desc-position="bottom"><img alt="" src="../reg2.png"></a><br>* Option 2. <br>* Texas Instruments TLV761 (5.0 V fixed-output version)<br>* Low cost ($0.216)<br>* <a href="https://www.ti.com/product/TLV761">Link to product</a></td>
 <td>* Input voltage up to 18 V, so a 9 V adapter works<br>* Delivers up to 1 A<br>* Low dropout, about 0.9 V typical at 1 A<br>* Low quiescent current, about 60 µA<br>* ±1% output accuracy<br>* Stable with a 1 µF ceramic output capacitor</td>
 <td>* Surface-mount only (SOT-223 or TO-252), which does not fit our through-hole PCB<br>* The 5.0 V version must be ordered specifically<br>* Harder to hand-solder than a TO-220</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg3.png" data-desc-position="bottom"><img alt="" src="../reg3.png"></a><br>* Option 3. <br>* LM2940-5.0 Low-Dropout 5 V Regulator<br>* Moderate cost (verify price)<br>* <a href="https://www.ti.com/product/LM2940-N">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../reg3.png" data-desc-position="bottom"><img alt="" src="../reg3.png"></a><br>* Option 3. <br>* LM2940-5.0 Low-Dropout 5 V Regulator<br>* Moderate cost ($1.139)<br>* <a href="https://www.ti.com/product/LM2940-N">Link to product</a></td>
 <td>* Very low dropout, about 0.5 V<br>* Delivers up to about 1 A<br>* Wide input voltage range</td>
 <td>* More expensive<br>* Requires an output capacitor of at least 22 µF with controlled ESR<br>* More demanding to lay out</td>
 </tr>
@@ -1055,7 +1286,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../../01-Block-Diagram/Block-Diagram/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Individal Block Diagram">
+          <a href="../../01-Block-Diagram/Block-Diagram/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Individual Block Diagram">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
@@ -1065,7 +1296,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Individal Block Diagram
+                Individual Block Diagram
               </div>
             </div>
           </a>

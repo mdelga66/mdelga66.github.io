@@ -26,7 +26,7 @@
 
     
       
-        <title>Individal Block Diagram - EGR 304 Mateo Delgado Data Sheet</title>
+        <title>Individual Block Diagram - EGR 304 Mateo Delgado Data Sheet</title>
       
     
     
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Individal Block Diagram
+              Individual Block Diagram
             
           </span>
         </div>
@@ -361,12 +361,32 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../Appendix/" class="md-tabs__link">
+        <a href="../../08-Hardward-V2/Hardware-V2/" class="md-tabs__link">
           
   
     
   
-  Appendix
+  08 Hardward V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../09-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  09 Resources
 
         </a>
       </li>
@@ -511,7 +531,7 @@
           
   
   <span class="md-ellipsis">
-    Individal Block Diagram
+    Individual Block Diagram
   </span>
   
 
@@ -522,7 +542,7 @@
         
   
   <span class="md-ellipsis">
-    Individal Block Diagram
+    Individual Block Diagram
   </span>
   
 
@@ -545,6 +565,24 @@
   <a href="#overview" class="md-nav__link">
     <span class="md-ellipsis">
       Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-each-element-meets-the-team-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How each element meets the team product requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#source-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      Source files
     </span>
   </a>
   
@@ -852,14 +890,50 @@
     
       
         
-          
-        
+      
+    
+    
+      
+      
+    
+    
       
         
-      
         
       
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
         
+  
+  
+    <a href="../../08-Hardward-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Hardward V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
       
         
       
@@ -879,11 +953,11 @@
         
   
   
-    <a href="../../Appendix/" class="md-nav__link">
+    <a href="../../09-Resources/Resources/" class="md-nav__link">
       
   
   <span class="md-ellipsis">
-    Appendix
+    09 Resources
   </span>
   
 
@@ -931,6 +1005,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-element-meets-the-team-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How each element meets the team product requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#source-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      Source files
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -954,11 +1046,70 @@
   
 
 
-  <h1>Individal Block Diagram</h1>
+  <h1>Individual Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
-<p>Microphone Input Block Diagram - Power starts at a 9 volt DC wall adapter (unregulated), which plugs into the barrel jack and feeds the 5V Voltage Regulator LM7805. The regulator's 5 volt output powers the Curiosity Nano through its VTG pin, along with the microphone and the op amp. The signal starts at a CUI Devices electret microphone. It’s small and cheap, but its output is only millivolts, so it goes into an MCP6004 op amp. I chose that op amp because it’s rail-to-rail, runs from 5 volts, and has four amplifiers in one chip, so I use one and have spares. The amplified signal goes to pin RA0, the ADC on the PIC18F57Q43, which turns sound into numbers. I send those numbers out over UART. I chose UART because it needs only TX, RX and ground, it’s built into the Curiosity Nano, and it connects straight to Sultan’s board through connector 1. I also have a push button on RC4 and a test LED on RC5, which the PIC drives.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../block.png" data-desc-position="bottom"><img alt="My Block Diagram " src="../block.png"></a></p>
+<p>This is the block diagram for the microphone subsystem of Team 105's RadioLink project.</p>
+<p><strong>Power.</strong> Power starts at a 9 V DC wall adapter (unregulated), which plugs into the barrel jack and passes through fuse F1 to the 5 V voltage regulator (LM7805 family; I used the onsemi MC7805CTG). The regulator's 5 V output powers the Curiosity Nano through its VTG pin, along with the microphone and the op amp.</p>
+<p><strong>Microphone.</strong> The signal starts at a CUI Devices CMC-6027-24T electret microphone. It's small and cheap, but its output is only millivolts, so it goes into an op amp.</p>
+<p><strong>Op amp.</strong> I chose the MCP6004 because it's rail-to-rail, runs from 5 volts, and has four amplifiers in one chip, so I use one and have spares.</p>
+<p><strong>Microcontroller.</strong> The amplified signal goes to pin RA0, the ADC on the PIC18F57Q43, which turns sound into numbers. I send those numbers out over UART through connector 1 to Sultan's board. I chose UART because it needs only TX, RX and ground, and it's built into the Curiosity Nano.</p>
+<p><strong>User interface.</strong> A push button on RC4 and a test LED on RC5, both driven by the PIC, let me test the board.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../block.png" data-desc-position="bottom"><img alt="Final block diagram of the microphone subsystem" src="../block.png"></a></p>
+<h2 id="how-each-element-meets-the-team-product-requirements">How each element meets the team product requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it does</th>
+<th>Requirement it supports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 V adapter, barrel jack</td>
+<td>Supplies power from a standard wall source during development and testing</td>
+<td>5.1: uses standardized components and connectors where practical</td>
+</tr>
+<tr>
+<td>Fuse F1</td>
+<td>Opens the circuit on an overcurrent fault so the board and the supply are protected</td>
+<td>6.4: protection against short circuits and other foreseeable electrical faults</td>
+</tr>
+<tr>
+<td>5 V regulator (LM7805)</td>
+<td>Turns the unregulated 9 V into a steady 5 V rail for the analog and digital parts</td>
+<td>6.4: protection against foreseeable electrical faults; 5.1: standardized components</td>
+</tr>
+<tr>
+<td>CMC-6027-24T microphone</td>
+<td>Converts the user's voice into a small electrical signal</td>
+<td>2.2: essential communication functions without a connected smartphone</td>
+</tr>
+<tr>
+<td>MCP6004 op amp</td>
+<td>Amplifies the microphone signal to fit the ADC range, using one of four amplifiers in a single chip</td>
+<td>5.3: minimizes unnecessary components and assembly complexity</td>
+</tr>
+<tr>
+<td>PIC18F57Q43 (RA0 ADC, UART)</td>
+<td>Digitizes the audio and sends it out over UART</td>
+<td>2.2: standalone operation without a smartphone; 2.1: sending data without cellular service</td>
+</tr>
+<tr>
+<td>Connector 1 to Sultan's board</td>
+<td>Carries the data to the display subsystem over a standard 8-pin connector</td>
+<td>5.1: standardized connectors; 1.1: supports the built-in screen</td>
+</tr>
+<tr>
+<td>Button (RC4) and LED (RC5)</td>
+<td>Lets me trigger the board and see its status during testing</td>
+<td>5.4: functional testing of each subsystem; 3.6: feedback that an input was registered</td>
+</tr>
+</tbody>
+</table>
+<h2 id="source-files">Source files</h2>
+<p><a href="../Team105BlockDiagram.drawio">Download the block diagram source file (draw.io)</a></p>
 
 
 
