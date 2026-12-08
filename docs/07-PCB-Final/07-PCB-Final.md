@@ -2,7 +2,7 @@
 title: Final PCB
 ---
 
-## Raw PCB (Before Population)
+## Raw PCB
 
 ![Raw microphone subsystem PCB before soldering](rawpcb.jpeg){ width="400" }
 
